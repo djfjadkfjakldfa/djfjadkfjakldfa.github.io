@@ -1,4 +1,0 @@
-discord.py
-tls-client
-colorama
-flask
