@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>인증 완료 | 최저가 오리오 티티</title>
+<link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Pretendard,system-ui,sans-serif;background:#070d19;color:#fff;min-height:100vh;display:grid;place-items:center;padding:24px;overflow:hidden}
+body:before,body:after{content:"";position:fixed;width:420px;height:420px;border-radius:50%;filter:blur(150px);background:#087bff;opacity:.17;z-index:-1}
+body:before{top:-180px;left:-120px}body:after{right:-180px;bottom:-180px}
+.card{width:min(100%,510px);text-align:center;padding:48px 34px;border:1px solid #398dff42;border-radius:28px;background:linear-gradient(145deg,#101f37eF,#0b1425f2);box-shadow:0 25px 90px #001b4770;animation:show .7s ease}
+@keyframes show{from{opacity:0;transform:translateY(22px) scale(.98)}to{opacity:1;transform:none}}
+.mark{width:112px;height:112px;margin:0 auto 28px;border-radius:35px;display:grid;place-items:center;font-size:56px;color:white;background:linear-gradient(145deg,#168cff,#0753c9);box-shadow:0 0 55px #087bff66,inset 0 1px 2px #ffffff66}
+.eyebrow{font-size:11px;letter-spacing:3px;font-weight:800;color:#64aaff;margin-bottom:15px}
+h1{font-size:clamp(27px,6vw,38px);letter-spacing:-1.4px;font-weight:900;margin-bottom:15px}
+h1 span{color:#58a5ff}
+p{color:#9aabc2;font-size:14px;line-height:1.9}
+.user{display:inline-block;margin:24px 0 30px;padding:11px 17px;border-radius:12px;background:#142b49;border:1px solid #398dff35;color:#dcecff;font-size:13px}
+a{display:block;text-decoration:none;background:linear-gradient(110deg,#087bff,#1760db);color:white;font-weight:800;padding:17px;border-radius:14px;box-shadow:0 8px 28px #0069ff44;transition:.2s}
+a:hover{transform:translateY(-3px);filter:brightness(1.1)}
+small{display:block;margin-top:24px;color:#60738e;font-size:10px;letter-spacing:2px}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="mark">✓</div>
+<div class="eyebrow">DISCORD VERIFICATION COMPLETE</div>
+<h1>인증이 <span>완료되었습니다!</span></h1>
+<p>디스코드 계정 확인이 정상적으로 완료되었습니다.<br>이제 최저가 오리오 티티 서비스를 이용하실 수 있습니다.</p>
+<div class="user">인증 계정 · {{ username }}</div>
+<a href="/">홈으로 이동하기　→</a>
+<small>ORIO TT · THANK YOU</small>
+</div>
+</body>
+</html>
